@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Interactive Task Management</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fas fa-list-check"></i>
+
+        TaskFlow
+
+    </div>
+
+    <button id="themeBtn">
+
+        <i class="fas fa-moon"></i>
+
+    </button>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>
+
+            Welcome to TaskFlow
+
+        </h1>
+
+        <p>
+
+            Organize your daily work with a simple and interactive task manager.
+
+        </p>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="images/hero.png" alt="TaskFlow">
+
+    </div>
+
+</section>
+
+<!-- Dashboard -->
+
+<section class="dashboard">
+
+    <div class="card">
+
+        <h2 id="totalTasks">0</h2>
+
+        <p>Total Tasks</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2 id="completedTasks">0</h2>
+
+        <p>Completed</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2 id="pendingTasks">0</h2>
+
+        <p>Pending</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2 id="liveTime"></h2>
+
+        <p>Current Time</p>
+
+    </div>
+
+</section>
+
+<!-- Add Task -->
+
+<section class="task-section">
+
+    <h2>Add New Task</h2>
+
+    <form id="taskForm">
+
+        <input
+        type="text"
+        id="taskInput"
+        placeholder="Enter your task"
+        required>
+
+        <button type="submit">
+
+            <i class="fas fa-plus"></i>
+
+            Add Task
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- Search -->
+
+<section class="search">
+
+    <input
+    type="text"
+    id="searchInput"
+    placeholder="Search Tasks...">
+
+</section>
+
+<!-- Task List -->
+
+<section class="tasks">
+
+    <h2>My Tasks</h2>
+
+    <div id="taskList">
+
+        <div class="empty">
+
+            <img src="images/empty.png" alt="Empty">
+
+            <p>
+
+                No Tasks Available
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <p>
+
+        © 2026 TaskFlow | Interactive Task Management Web Application
+
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
